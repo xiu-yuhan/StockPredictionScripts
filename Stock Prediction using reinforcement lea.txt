@@ -1,0 +1,17 @@
+Stock Prediction using reinforcement learning.
+
+Main Program
+    Data Grabber
+        Grabs stock data periodically
+        Appends them to a list
+    Technical Analysis Program
+        Takes list and applies technical analysis to the list
+        Returns buy, sell, hold percentages
+    Decision maker
+        Using Variables: Play period, Time held, technical analysis results, and past trades and makes trade
+    Recorder
+        After a stock has been sold, record the value of the trade
+
+
+Global Variables
+    2D list or dict of stock names and past trades
